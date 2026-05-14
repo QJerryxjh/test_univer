@@ -1,11 +1,8 @@
 {
   "compilerOptions": {
+    "noImplicitAny": false,
     "target": "es5",
-    "lib": [
-      "dom",
-      "dom.iterable",
-      "esnext"
-    ],
+    "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
     "skipLibCheck": true,
     "esModuleInterop": true,
@@ -14,13 +11,17 @@
     "forceConsistentCasingInFileNames": true,
     "noFallthroughCasesInSwitch": true,
     "module": "esnext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
-    "noEmit": true,
-    "jsx": "react-jsx"
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "jsx": "react-jsx",
+    "baseUrl": "./src",
+    "downlevelIteration": true,
+    "outDir": "build",
+    "typeRoots": ["node_modules/@types", "./src/typing.d.ts"],
+    "composite": true
   },
-  "include": [
-    "src"
-  ]
+  "include": ["src"]
 }
