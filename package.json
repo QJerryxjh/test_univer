@@ -16,9 +16,9 @@
     "react-scripts": "5.0.1",
     "typescript": "^4.9.5",
     "web-vitals": "^2.1.4",
-    "@univerjs/preset-sheets-core": "0.22.1",
-    "@univerjs/preset-sheets-drawing": "0.22.1",
-    "@univerjs/presets": "0.22.1"
+    "@univerjs/preset-sheets-core": "0.25.0",
+    "@univerjs/preset-sheets-drawing": "0.25.0",
+    "@univerjs/presets": "0.25.0"
   },
   "scripts": {
     "start": "react-scripts start",
