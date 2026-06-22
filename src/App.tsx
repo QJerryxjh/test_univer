@@ -66,10 +66,10 @@ export function App() {
           const originSheetFloatDomId = floatDomId.current
           const worksheet = univerAPI?.getActiveSheet()?.worksheet
           if (!worksheet || !originSheetFloatDomId) return
-          worksheet?.removeFloatDom(originSheetFloatDomId)
+          worksheet?.getAllFloatDoms()
         }}
       >
-        删除
+        获取所有float dom
       </button>
       <div ref={containerRef} style={{ height: '80vh', width: '100vw' }} />
     </>
