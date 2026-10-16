@@ -66,7 +66,7 @@ export function App() {
           const originSheetFloatDomId = floatDomId.current
           const worksheet = univerAPI?.getActiveSheet()?.worksheet
           if (!worksheet || !originSheetFloatDomId) return
-          worksheet?.getAllFloatDoms()
+          console.log(worksheet?.getAllFloatDoms())
         }}
       >
         获取所有float dom
